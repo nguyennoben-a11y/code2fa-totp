@@ -1,0 +1,11 @@
+{
+  "name": "code2fa-totp",
+  "version": "1.0.0",
+  "description": "Zero-dependency TOTP/HOTP, Steam Guard and Google Authenticator migration QR parser for browsers and Node.js. Engine of code2fa.co.",
+  "type": "module",
+  "main": "totp.js",
+  "scripts": { "test": "node test.mjs" },
+  "keywords": ["totp", "2fa", "otp", "hotp", "rfc6238", "google-authenticator", "otpauth", "steam-guard", "authenticator"],
+  "homepage": "https://code2fa.co",
+  "license": "MIT"
+}
