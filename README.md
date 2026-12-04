@@ -49,3 +49,11 @@ A 2FA secret is as sensitive as a password. This library never sends keys anywhe
 ## License
 
 MIT © 2026 Code2FA
+
+## Guides
+
+- [How to get a 2FA code](https://code2fa.co/blog/how-to-get-a-2fa-code/)
+- [2FA code not working? 7 causes](https://code2fa.co/blog/2fa-code-not-working/)
+- [Get 2FA codes with an API or code](https://code2fa.co/blog/2fa-code-api-python-javascript/)
+- [Steam Guard codes](https://code2fa.co/blog/steam-guard-code/)
+- All guides: https://code2fa.co/blog/ · Tiếng Việt: https://code2fa.co/vi/blog/ · Русский: https://code2fa.co/ru/blog/
